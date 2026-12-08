@@ -53,4 +53,4 @@ console.log(User);
 
 const InvalidUser = safeJsonParse<User>(InvalidJSON, isUser);
 
-console.log(InvalidUser);
+console.log(InvalidUser)
