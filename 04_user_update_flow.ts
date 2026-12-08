@@ -98,8 +98,3 @@ try {
 } catch (error) {
     console.log("Expected error:", (error as Error).message);
 }
-
-// Compile-time protection (uncommenting either line produces a TypeScript error):
-// updateUser(1, { id: 999, name: "Hacked" });
-// const sneaky = { uuid: "usr-999-xxxx", email: "new@example.com" };
-// updateUser(2, sneaky);
