@@ -27,7 +27,6 @@ export class EventEmitter<TEvents extends object> {
     }
 }
 
-
     interface AppEvents {
         "user:login": { userId: string; role: "admin" | "Employee" };
         "order:total": number;
